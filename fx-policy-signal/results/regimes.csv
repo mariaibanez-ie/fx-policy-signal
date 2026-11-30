@@ -1,0 +1,14 @@
+strategy,calm (VIX <= median),stressed (VIX > median)
+logistic | price only,-0.111,-0.501
+logistic | stance only,0.991,-0.138
+logistic | price + stance,0.419,-0.522
+logistic | dictionary only,0.804,-0.221
+logistic | price + dictionary,0.363,-0.159
+xgboost | price only,0.621,0.236
+xgboost | stance only,0.225,-0.352
+xgboost | price + stance,0.668,-0.258
+xgboost | dictionary only,1.185,-0.344
+xgboost | price + dictionary,0.318,0.338
+"logistic | naive (untuned, level features)",1.254,0.376
+buy and hold EUR/USD,-1.203,0.141
+carry (long higher-rate currency),1.203,-0.142

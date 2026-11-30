@@ -1,0 +1,14 @@
+strategy,0 bp,1 bp,2 bp,5 bp
+logistic | price only,-0.253,-0.306,-0.36,-0.519
+logistic | stance only,0.428,0.376,0.324,0.168
+logistic | price + stance,0.024,-0.042,-0.107,-0.305
+logistic | dictionary only,0.357,0.305,0.253,0.095
+logistic | price + dictionary,0.165,0.096,0.026,-0.182
+xgboost | price only,0.53,0.431,0.331,0.032
+xgboost | stance only,-0.051,-0.109,-0.167,-0.341
+xgboost | price + stance,0.232,0.155,0.078,-0.154
+xgboost | dictionary only,0.43,0.372,0.313,0.136
+xgboost | price + dictionary,0.386,0.327,0.268,0.09
+"logistic | naive (untuned, level features)",0.885,0.804,0.723,0.48
+buy and hold EUR/USD,-0.426,-0.427,-0.427,-0.428
+carry (long higher-rate currency),0.426,0.426,0.426,0.425

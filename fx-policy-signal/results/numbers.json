@@ -1,0 +1,373 @@
+{
+  "sample": {
+    "statements_fed": 69,
+    "statements_ecb": 63,
+    "sentences": 5249,
+    "days": 2026,
+    "first_day": "2019-01-31",
+    "last_day": "2026-11-13"
+  },
+  "metrics": {
+    "logistic | price only": {
+      "ann_return_pct": -0.322,
+      "ann_vol_pct": 1.05,
+      "sharpe": -0.306,
+      "max_drawdown_pct": -2.882,
+      "turnover_per_year": 5.551,
+      "t_stat": -0.753,
+      "hit_rate_pct": 48.652,
+      "auc": 0.463,
+      "hit_rate_p_value": 0.688
+    },
+    "logistic | stance only": {
+      "ann_return_pct": 1.042,
+      "ann_vol_pct": 2.77,
+      "sharpe": 0.376,
+      "max_drawdown_pct": -4.22,
+      "turnover_per_year": 14.343,
+      "t_stat": 0.924,
+      "hit_rate_pct": 49.047,
+      "auc": 0.499,
+      "hit_rate_p_value": 0.774
+    },
+    "logistic | price + stance": {
+      "ann_return_pct": -0.044,
+      "ann_vol_pct": 1.07,
+      "sharpe": -0.042,
+      "max_drawdown_pct": -2.552,
+      "turnover_per_year": 7.015,
+      "t_stat": -0.102,
+      "hit_rate_pct": 47.6,
+      "auc": 0.468,
+      "hit_rate_p_value": 0.456
+    },
+    "logistic | dictionary only": {
+      "ann_return_pct": 1.096,
+      "ann_vol_pct": 3.597,
+      "sharpe": 0.305,
+      "max_drawdown_pct": -8.092,
+      "turnover_per_year": 18.678,
+      "t_stat": 0.749,
+      "hit_rate_pct": 50.822,
+      "auc": 0.507,
+      "hit_rate_p_value": 0.863
+    },
+    "logistic | price + dictionary": {
+      "ann_return_pct": 0.161,
+      "ann_vol_pct": 1.686,
+      "sharpe": 0.096,
+      "max_drawdown_pct": -4.234,
+      "turnover_per_year": 11.63,
+      "t_stat": 0.235,
+      "hit_rate_pct": 49.77,
+      "auc": 0.483,
+      "hit_rate_p_value": 0.954
+    },
+    "xgboost | price only": {
+      "ann_return_pct": 1.433,
+      "ann_vol_pct": 3.327,
+      "sharpe": 0.431,
+      "max_drawdown_pct": -5.258,
+      "turnover_per_year": 32.978,
+      "t_stat": 1.058,
+      "hit_rate_pct": 52.137,
+      "auc": 0.508,
+      "hit_rate_p_value": 0.528
+    },
+    "xgboost | stance only": {
+      "ann_return_pct": -0.416,
+      "ann_vol_pct": 3.806,
+      "sharpe": -0.109,
+      "max_drawdown_pct": -11.101,
+      "turnover_per_year": 21.815,
+      "t_stat": -0.269,
+      "hit_rate_pct": 49.901,
+      "auc": 0.481,
+      "hit_rate_p_value": 1.0
+    },
+    "xgboost | price + stance": {
+      "ann_return_pct": 0.513,
+      "ann_vol_pct": 3.313,
+      "sharpe": 0.155,
+      "max_drawdown_pct": -10.238,
+      "turnover_per_year": 25.42,
+      "t_stat": 0.381,
+      "hit_rate_pct": 49.704,
+      "auc": 0.495,
+      "hit_rate_p_value": 0.954
+    },
+    "xgboost | dictionary only": {
+      "ann_return_pct": 1.618,
+      "ann_vol_pct": 4.354,
+      "sharpe": 0.372,
+      "max_drawdown_pct": -7.062,
+      "turnover_per_year": 25.43,
+      "t_stat": 0.913,
+      "hit_rate_pct": 52.005,
+      "auc": 0.516,
+      "hit_rate_p_value": 0.528
+    },
+    "xgboost | price + dictionary": {
+      "ann_return_pct": 1.06,
+      "ann_vol_pct": 3.24,
+      "sharpe": 0.327,
+      "max_drawdown_pct": -8.75,
+      "turnover_per_year": 19.027,
+      "t_stat": 0.804,
+      "hit_rate_pct": 51.676,
+      "auc": 0.516,
+      "hit_rate_p_value": 0.606
+    },
+    "logistic | naive (untuned, level features)": {
+      "ann_return_pct": 5.036,
+      "ann_vol_pct": 6.264,
+      "sharpe": 0.804,
+      "max_drawdown_pct": -8.335,
+      "turnover_per_year": 50.542,
+      "t_stat": 1.975,
+      "hit_rate_pct": 49.441,
+      "auc": 0.517,
+      "hit_rate_p_value": 0.863
+    },
+    "buy and hold EUR/USD": {
+      "ann_return_pct": -3.093,
+      "ann_vol_pct": 7.25,
+      "sharpe": -0.427,
+      "max_drawdown_pct": -27.075,
+      "turnover_per_year": 0.0,
+      "t_stat": -1.048,
+      "hit_rate_pct": NaN,
+      "auc": NaN,
+      "hit_rate_p_value": NaN
+    },
+    "carry (long higher-rate currency)": {
+      "ann_return_pct": 3.09,
+      "ann_vol_pct": 7.25,
+      "sharpe": 0.426,
+      "max_drawdown_pct": -15.942,
+      "turnover_per_year": 0.0,
+      "t_stat": 1.047,
+      "hit_rate_pct": NaN,
+      "auc": NaN,
+      "hit_rate_p_value": NaN
+    }
+  },
+  "cost_sensitivity": {
+    "logistic | price only": {
+      "0 bp": -0.253,
+      "1 bp": -0.306,
+      "2 bp": -0.36,
+      "5 bp": -0.519
+    },
+    "logistic | stance only": {
+      "0 bp": 0.428,
+      "1 bp": 0.376,
+      "2 bp": 0.324,
+      "5 bp": 0.168
+    },
+    "logistic | price + stance": {
+      "0 bp": 0.024,
+      "1 bp": -0.042,
+      "2 bp": -0.107,
+      "5 bp": -0.305
+    },
+    "logistic | dictionary only": {
+      "0 bp": 0.357,
+      "1 bp": 0.305,
+      "2 bp": 0.253,
+      "5 bp": 0.095
+    },
+    "logistic | price + dictionary": {
+      "0 bp": 0.165,
+      "1 bp": 0.096,
+      "2 bp": 0.026,
+      "5 bp": -0.182
+    },
+    "xgboost | price only": {
+      "0 bp": 0.53,
+      "1 bp": 0.431,
+      "2 bp": 0.331,
+      "5 bp": 0.032
+    },
+    "xgboost | stance only": {
+      "0 bp": -0.051,
+      "1 bp": -0.109,
+      "2 bp": -0.167,
+      "5 bp": -0.341
+    },
+    "xgboost | price + stance": {
+      "0 bp": 0.232,
+      "1 bp": 0.155,
+      "2 bp": 0.078,
+      "5 bp": -0.154
+    },
+    "xgboost | dictionary only": {
+      "0 bp": 0.43,
+      "1 bp": 0.372,
+      "2 bp": 0.313,
+      "5 bp": 0.136
+    },
+    "xgboost | price + dictionary": {
+      "0 bp": 0.386,
+      "1 bp": 0.327,
+      "2 bp": 0.268,
+      "5 bp": 0.09
+    },
+    "logistic | naive (untuned, level features)": {
+      "0 bp": 0.885,
+      "1 bp": 0.804,
+      "2 bp": 0.723,
+      "5 bp": 0.48
+    },
+    "buy and hold EUR/USD": {
+      "0 bp": -0.426,
+      "1 bp": -0.427,
+      "2 bp": -0.427,
+      "5 bp": -0.428
+    },
+    "carry (long higher-rate currency)": {
+      "0 bp": 0.426,
+      "1 bp": 0.426,
+      "2 bp": 0.426,
+      "5 bp": 0.425
+    }
+  },
+  "regimes": {
+    "logistic | price only": {
+      "calm (VIX <= median)": -0.111,
+      "stressed (VIX > median)": -0.501
+    },
+    "logistic | stance only": {
+      "calm (VIX <= median)": 0.991,
+      "stressed (VIX > median)": -0.138
+    },
+    "logistic | price + stance": {
+      "calm (VIX <= median)": 0.419,
+      "stressed (VIX > median)": -0.522
+    },
+    "logistic | dictionary only": {
+      "calm (VIX <= median)": 0.804,
+      "stressed (VIX > median)": -0.221
+    },
+    "logistic | price + dictionary": {
+      "calm (VIX <= median)": 0.363,
+      "stressed (VIX > median)": -0.159
+    },
+    "xgboost | price only": {
+      "calm (VIX <= median)": 0.621,
+      "stressed (VIX > median)": 0.236
+    },
+    "xgboost | stance only": {
+      "calm (VIX <= median)": 0.225,
+      "stressed (VIX > median)": -0.352
+    },
+    "xgboost | price + stance": {
+      "calm (VIX <= median)": 0.668,
+      "stressed (VIX > median)": -0.258
+    },
+    "xgboost | dictionary only": {
+      "calm (VIX <= median)": 1.185,
+      "stressed (VIX > median)": -0.344
+    },
+    "xgboost | price + dictionary": {
+      "calm (VIX <= median)": 0.318,
+      "stressed (VIX > median)": 0.338
+    },
+    "logistic | naive (untuned, level features)": {
+      "calm (VIX <= median)": 1.254,
+      "stressed (VIX > median)": 0.376
+    },
+    "buy and hold EUR/USD": {
+      "calm (VIX <= median)": -1.203,
+      "stressed (VIX > median)": 0.141
+    },
+    "carry (long higher-rate currency)": {
+      "calm (VIX <= median)": 1.203,
+      "stressed (VIX > median)": -0.142
+    }
+  },
+  "score_validation": [
+    {
+      "method": "FOMC-RoBERTa",
+      "horizon_months": 6,
+      "n": 124,
+      "corr_all": 0.399,
+      "corr_ecb": 0.496,
+      "corr_fed": 0.346
+    },
+    {
+      "method": "FOMC-RoBERTa",
+      "horizon_months": 12,
+      "n": 116,
+      "corr_all": 0.281,
+      "corr_ecb": 0.492,
+      "corr_fed": 0.174
+    },
+    {
+      "method": "Dictionary",
+      "horizon_months": 6,
+      "n": 124,
+      "corr_all": 0.226,
+      "corr_ecb": 0.67,
+      "corr_fed": -0.037
+    },
+    {
+      "method": "Dictionary",
+      "horizon_months": 12,
+      "n": 116,
+      "corr_all": 0.241,
+      "corr_ecb": 0.709,
+      "corr_fed": -0.065
+    }
+  ],
+  "dml_main_5d_lasso": {
+    "method": "DML, Lasso",
+    "outcome": "ret_5d_after",
+    "effect": 1.4531,
+    "std_error": 0.9377,
+    "p_value": 0.1212,
+    "ci_low": -0.3579,
+    "ci_high": 3.2909,
+    "effect_typical_shift_pct": 0.2474,
+    "ci_low_typical_pct": -0.0609,
+    "ci_high_typical_pct": 0.5604
+  },
+  "dml_main_1d_lasso": {
+    "method": "DML, Lasso",
+    "outcome": "ret_1d_after",
+    "effect": -0.0036,
+    "std_error": 0.374,
+    "p_value": 0.9922,
+    "ci_low": -0.731,
+    "ci_high": 0.7293,
+    "effect_typical_shift_pct": -0.0006,
+    "ci_low_typical_pct": -0.1245,
+    "ci_high_typical_pct": 0.1242
+  },
+  "dml_placebo": {
+    "method": "Placebo: DML, Lasso",
+    "outcome": "ret_5d_before",
+    "effect": 0.2328,
+    "std_error": 0.6157,
+    "p_value": 0.7054,
+    "ci_low": -0.933,
+    "ci_high": 1.4396,
+    "effect_typical_shift_pct": 0.0396,
+    "ci_low_typical_pct": -0.1589,
+    "ci_high_typical_pct": 0.2451
+  },
+  "shap_share": {
+    "days_since_ecb": 0.2372,
+    "vix": 0.2095,
+    "days_since_fed": 0.1698,
+    "ret_5d": 0.1493,
+    "ret_20d": 0.0574,
+    "fed_chg": 0.0574,
+    "ret_60d": 0.0425,
+    "ecb_chg": 0.0287,
+    "gap_level": 0.0276,
+    "rel_shift": 0.0152,
+    "vol_20d": 0.0052,
+    "rate_diff_chg_60d": 0.0
+  }
+}

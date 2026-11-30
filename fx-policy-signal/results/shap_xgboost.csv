@@ -1,0 +1,13 @@
+feature,mean_abs_shap,share_of_total
+days_since_ecb,0.0606,0.2372
+vix,0.0535,0.2095
+days_since_fed,0.0434,0.1698
+ret_5d,0.0381,0.1493
+ret_20d,0.0147,0.0574
+fed_chg,0.0147,0.0574
+ret_60d,0.0109,0.0425
+ecb_chg,0.0073,0.0287
+gap_level,0.0071,0.0276
+rel_shift,0.0039,0.0152
+vol_20d,0.0013,0.0052
+rate_diff_chg_60d,0.0,0.0

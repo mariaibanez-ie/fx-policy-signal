@@ -1,0 +1,18 @@
+# Tested with Python 3.10 and 3.12. Versions pinned for exact reproducibility.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+xgboost==3.2.0
+statsmodels==0.15.0
+doubleml==0.11.4
+matplotlib==3.10.9
+transformers==5.20.2
+torch==2.14.1
+# data download (only needed for --refresh-data)
+yfinance==1.8.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+# dashboard (optional)
+streamlit==1.65.0
+altair==6.2.2

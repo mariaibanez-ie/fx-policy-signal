@@ -1,0 +1,13 @@
+method,outcome,effect,std_error,p_value,ci_low,ci_high,effect_typical_shift_pct,ci_low_typical_pct,ci_high_typical_pct
+"OLS, no controls",ret_1d_after,0.0064,0.3789,0.9865,-0.7362,0.749,0.0011,-0.1254,0.1275
+"OLS, with controls",ret_1d_after,-0.0098,0.4671,0.9833,-0.9252,0.9057,-0.0017,-0.1575,0.1542
+"DML, Lasso",ret_1d_after,-0.0036,0.374,0.9922,-0.731,0.7293,-0.0006,-0.1245,0.1242
+"DML, Random forest",ret_1d_after,0.0837,0.3983,0.8335,-0.6764,0.8644,0.0143,-0.1152,0.1472
+"OLS, no controls",ret_5d_after,1.3812,0.9241,0.135,-0.43,3.1924,0.2352,-0.0732,0.5436
+"OLS, with controls",ret_5d_after,1.132,1.0429,0.2777,-0.912,3.176,0.1928,-0.1553,0.5408
+"DML, Lasso",ret_5d_after,1.4531,0.9377,0.1212,-0.3579,3.2909,0.2474,-0.0609,0.5604
+"DML, Random forest",ret_5d_after,1.162,0.9077,0.2005,-0.5876,2.9411,0.1979,-0.1,0.5008
+"Placebo: DML, Lasso",ret_5d_before,0.2328,0.6157,0.7054,-0.933,1.4396,0.0396,-0.1589,0.2451
+"DML, Lasso, ECB only",ret_5d_after,-0.0936,1.3542,0.9449,-2.7016,2.5607,-0.0159,-0.46,0.436
+"DML, Lasso, FED only",ret_5d_after,2.2398,1.3634,0.1004,-0.1856,4.9121,0.3814,-0.0316,0.8364
+"DML, Lasso, dictionary scores",ret_5d_after,-1.3879,1.3037,0.2871,-3.9927,1.1674,-0.1338,-0.385,0.1126

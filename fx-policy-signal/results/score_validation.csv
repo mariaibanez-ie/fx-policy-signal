@@ -1,0 +1,5 @@
+method,horizon_months,n,corr_all,corr_ecb,corr_fed
+FOMC-RoBERTa,6,124,0.399,0.496,0.346
+FOMC-RoBERTa,12,116,0.281,0.492,0.174
+Dictionary,6,124,0.226,0.67,-0.037
+Dictionary,12,116,0.241,0.709,-0.065

@@ -1,0 +1,61 @@
+model,features,test_year,train_days,C,max_depth,n_estimators,learning_rate,min_child_weight
+logistic,price only,2021,495,0.0003,,,,
+logistic,price only,2022,756,0.0003,,,,
+logistic,price only,2023,1016,0.0003,,,,
+logistic,price only,2024,1276,0.0003,,,,
+logistic,price only,2025,1538,0.0003,,,,
+logistic,price only,2026,1795,0.0003,,,,
+logistic,stance only,2021,495,0.03,,,,
+logistic,stance only,2022,756,0.003,,,,
+logistic,stance only,2023,1016,0.0003,,,,
+logistic,stance only,2024,1276,0.001,,,,
+logistic,stance only,2025,1538,0.0003,,,,
+logistic,stance only,2026,1795,0.0003,,,,
+logistic,price + stance,2021,495,0.0003,,,,
+logistic,price + stance,2022,756,0.0003,,,,
+logistic,price + stance,2023,1016,0.0003,,,,
+logistic,price + stance,2024,1276,0.0003,,,,
+logistic,price + stance,2025,1538,0.0003,,,,
+logistic,price + stance,2026,1795,0.0003,,,,
+logistic,dictionary only,2021,495,0.03,,,,
+logistic,dictionary only,2022,756,0.003,,,,
+logistic,dictionary only,2023,1016,0.003,,,,
+logistic,dictionary only,2024,1276,0.003,,,,
+logistic,dictionary only,2025,1538,0.003,,,,
+logistic,dictionary only,2026,1795,0.003,,,,
+logistic,price + dictionary,2021,495,0.001,,,,
+logistic,price + dictionary,2022,756,0.0003,,,,
+logistic,price + dictionary,2023,1016,0.001,,,,
+logistic,price + dictionary,2024,1276,0.0003,,,,
+logistic,price + dictionary,2025,1538,0.0003,,,,
+logistic,price + dictionary,2026,1795,0.0003,,,,
+xgboost,price only,2021,495,,1.0,300.0,0.1,50.0
+xgboost,price only,2022,756,,1.0,50.0,0.1,100.0
+xgboost,price only,2023,1016,,1.0,50.0,0.1,100.0
+xgboost,price only,2024,1276,,1.0,50.0,0.01,100.0
+xgboost,price only,2025,1538,,1.0,50.0,0.01,100.0
+xgboost,price only,2026,1795,,1.0,50.0,0.01,100.0
+xgboost,stance only,2021,495,,2.0,300.0,0.1,20.0
+xgboost,stance only,2022,756,,3.0,100.0,0.01,20.0
+xgboost,stance only,2023,1016,,1.0,100.0,0.01,50.0
+xgboost,stance only,2024,1276,,2.0,50.0,0.01,20.0
+xgboost,stance only,2025,1538,,1.0,50.0,0.01,20.0
+xgboost,stance only,2026,1795,,1.0,50.0,0.01,20.0
+xgboost,price + stance,2021,495,,2.0,50.0,0.01,20.0
+xgboost,price + stance,2022,756,,3.0,50.0,0.01,20.0
+xgboost,price + stance,2023,1016,,1.0,50.0,0.1,100.0
+xgboost,price + stance,2024,1276,,1.0,50.0,0.01,100.0
+xgboost,price + stance,2025,1538,,1.0,50.0,0.01,100.0
+xgboost,price + stance,2026,1795,,1.0,50.0,0.01,100.0
+xgboost,dictionary only,2021,495,,1.0,300.0,0.1,20.0
+xgboost,dictionary only,2022,756,,1.0,50.0,0.03,20.0
+xgboost,dictionary only,2023,1016,,1.0,50.0,0.01,20.0
+xgboost,dictionary only,2024,1276,,1.0,300.0,0.1,100.0
+xgboost,dictionary only,2025,1538,,1.0,50.0,0.01,20.0
+xgboost,dictionary only,2026,1795,,1.0,50.0,0.03,20.0
+xgboost,price + dictionary,2021,495,,2.0,100.0,0.01,20.0
+xgboost,price + dictionary,2022,756,,1.0,50.0,0.1,100.0
+xgboost,price + dictionary,2023,1016,,1.0,50.0,0.1,100.0
+xgboost,price + dictionary,2024,1276,,1.0,50.0,0.01,100.0
+xgboost,price + dictionary,2025,1538,,1.0,50.0,0.01,100.0
+xgboost,price + dictionary,2026,1795,,1.0,50.0,0.01,100.0
