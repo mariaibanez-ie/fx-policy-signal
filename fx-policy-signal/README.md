@@ -3,12 +3,14 @@
 
 Individual capstone project, *AI for Finance*, IE University (Maria Ibáñez Rodríguez, 2026).
 
+> **All code, data and results are in the [`fx-policy-signal/`](fx-policy-signal) folder of this repository.** Paths below are relative to that folder.
+
 The project scores every Fed and ECB monetary policy statement (January 2019 to October 2026) from
 dovish to hawkish with an NLP model (FOMC-RoBERTa), compares it with a classical dictionary method,
 and tests whether the difference in tone between the two central banks (1) predicts and helps trade
 EUR/USD out of sample and (2) causes EUR/USD to move around meetings (Double/Debiased ML).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/fx-policy-signal/blob/main/notebooks/run_all_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mariaibanez-ie/fx-policy-signal/blob/main/fx-policy-signal/notebooks/run_all_colab.ipynb)
 
 ## Reproduce everything
 
@@ -17,6 +19,7 @@ EUR/USD out of sample and (2) causes EUR/USD to move around meetings (Double/Deb
 **Locally** (Python 3.10–3.12):
 
 ```bash
+cd fx-policy-signal
 pip install -r requirements.txt
 python run_all.py                 # full run incl. FOMC-RoBERTa scoring (~12-15 min CPU)
 python run_all.py --skip-scoring  # reuse committed RoBERTa scores (~4-5 min)
