@@ -20,6 +20,18 @@ plt.rcParams.update({
 })
 R = config.RESULTS
 
+# readable names for figures
+STRAT = {"logistic | naive (untuned, level features)": "Naive logistic (untuned, level features)",
+         "logistic | stance only": "Logistic, stance only", "logistic | price only": "Logistic, price only",
+         "logistic | price + stance": "Logistic, price + stance", "logistic | dictionary only": "Logistic, dictionary only",
+         "xgboost | price only": "XGBoost, price only", "xgboost | price + stance": "XGBoost, price + stance",
+         "xgboost | dictionary only": "XGBoost, dictionary only", "xgboost | stance only": "XGBoost, stance only",
+         "carry (long higher-rate currency)": "Carry benchmark", "buy and hold EUR/USD": "Buy and hold EUR/USD"}
+FEAT = {"days_since_ecb": "Days since ECB meeting", "days_since_fed": "Days since Fed meeting", "vix": "VIX",
+        "ret_5d": "EUR/USD return, 5 days", "ret_20d": "EUR/USD return, 20 days", "ret_60d": "EUR/USD return, 60 days",
+        "vol_20d": "Volatility, 20 days", "rate_diff_chg_60d": "Rate-gap change, 60 days", "gap_level": "Stance gap (ECB - Fed)",
+        "ecb_chg": "ECB tone change", "fed_chg": "Fed tone change", "rel_shift": "Relative tone shift"}
+
 
 def _save(fig, name):
     fig.savefig(config.FIGURES / name, facecolor="white")
@@ -66,9 +78,9 @@ def fig3_cumulative():
              "carry (long higher-rate currency)": (SEA, "--", 1.6), "buy and hold EUR/USD": (DARK, "--", 1.4)}
     fig, ax = plt.subplots(figsize=(10, 4.6))
     for k, (c, ls, lw) in style.items():
-        ax.plot(r.index, 100 * r[k].cumsum(), color=c, ls=ls, lw=lw, label=k)
+        ax.plot(r.index, 100 * r[k].cumsum(), color=c, ls=ls, lw=lw, label=STRAT[k])
     ax.axhline(0, color=MID, lw=0.8); ax.set_ylabel("cumulative return, % (log)")
-    ax.legend(fontsize=9, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.08))
+    ax.legend(fontsize=9, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.08))
     ax.set_title("Walk-forward 2021-2026 (1 bp costs, incl. carry): the naive model's edge disappears once tuned")
     _save(fig, "fig3_cumulative_returns.png")
 
@@ -102,14 +114,14 @@ def fig5_robustness():
     fig, (a1, a2) = plt.subplots(1, 2, figsize=(11, 4))
     xs = [int(c.split()[0]) for c in cs.columns]
     for k, c in keep.items():
-        a1.plot(xs, cs.loc[k].values, "o-", color=c, label=k.replace(" (long higher-rate currency)", "").replace(" (untuned, level features)", " (untuned)"), lw=1.6)
+        a1.plot(xs, cs.loc[k].values, "o-", color=c, label=STRAT[k].replace(" (untuned, level features)", " (untuned)"), lw=1.6)
     a1.axhline(0, color=MID, lw=0.8); a1.set_xlabel("cost per unit traded, bp"); a1.set_ylabel("Sharpe ratio")
     a1.set_title("Transaction-cost sensitivity"); a1.legend(fontsize=8)
     x, w = np.arange(len(keep)), 0.38
     a2.bar(x - w / 2, rg.loc[list(keep), rg.columns[0]], w, color=SEA, label=rg.columns[0])
     a2.bar(x + w / 2, rg.loc[list(keep), rg.columns[1]], w, color=OCEAN, label=rg.columns[1])
     a2.axhline(0, color=MID, lw=0.8)
-    a2.set_xticks(x, [k.split(" (")[0].replace(" | ", "\n").replace("naive", "naive\n(untuned)") for k in keep], fontsize=8)
+    a2.set_xticks(x, [STRAT[k].replace(" (untuned, level features)", "\n(untuned)").replace(", ", "\n").replace(" benchmark", "") for k in keep], fontsize=8)
     a2.set_title("Sharpe ratio by VIX regime"); a2.legend(fontsize=8)
     fig.tight_layout()
     _save(fig, "fig5_robustness.png")
@@ -119,7 +131,7 @@ def fig6_shap():
     s = pd.read_csv(R / "shap_xgboost.csv").set_index("feature").sort_values("mean_abs_shap")
     text = {"gap_level", "ecb_chg", "fed_chg", "rel_shift"}
     fig, ax = plt.subplots(figsize=(7.5, 4.4))
-    ax.barh(s.index, s["mean_abs_shap"], color=[OCEAN if f in text else (SEA if f.startswith("days") else LIGHT) for f in s.index])
+    ax.barh([FEAT[f] for f in s.index], s["mean_abs_shap"], color=[OCEAN if f in text else (SEA if f.startswith("days") else LIGHT) for f in s.index])
     ax.set_xlabel("mean |SHAP value| (log-odds), out of sample")
     ax.set_title("What drives XGBoost (price + stance)")
     ax.text(0.98, 0.04, "navy = tone features, light blue = meeting calendar, grey = price/macro",
