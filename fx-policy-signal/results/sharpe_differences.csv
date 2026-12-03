@@ -1,0 +1,5 @@
+strategy,minus,sharpe_difference,ci_low,ci_high,share_of_resamples_above_zero
+logistic | stance only,logistic | price only,0.683,-0.137,1.497,0.953
+xgboost | price + stance,xgboost | price only,-0.276,-1.117,0.515,0.256
+logistic | stance only,carry (long higher-rate currency),-0.05,-1.068,0.893,0.438
+"logistic | naive (untuned, level features)",carry (long higher-rate currency),0.378,-0.573,1.255,0.788

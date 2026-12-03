@@ -1,0 +1,5 @@
+features,regularisation,sharpe,t_stat
+non-stationary levels,fixed C = 0.1,0.804,1.975
+non-stationary levels,tuned (time-series CV),0.493,1.211
+stationary,fixed C = 0.1,0.277,0.681
+stationary,tuned (time-series CV),-0.042,-0.102
