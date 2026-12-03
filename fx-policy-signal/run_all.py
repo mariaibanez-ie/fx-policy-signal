@@ -12,7 +12,7 @@ import warnings
 
 warnings.filterwarnings("ignore")
 
-from src import config, scoring, features, stationarity, models, evaluate, validate_scores, dml_analysis, interpret, figures  # noqa: E402
+from src import config, scoring, features, stationarity, models, evaluate, validate_scores, dml_analysis, interpret, decomposition, inference, figures  # noqa: E402
 
 STEPS = [
     ("Score statements (FOMC-RoBERTa + dictionary)", None),
@@ -23,6 +23,8 @@ STEPS = [
     ("Backtest, costs, regimes, diagnostics", evaluate.run),
     ("Double/Debiased ML", dml_analysis.run),
     ("Interpretation: SHAP and coefficients", interpret.run),
+    ("Decomposition: stationarity vs tuning", decomposition.run),
+    ("Inference: Newey-West t-stats, bootstrap Sharpe CIs", inference.run),
     ("Figures and key numbers", figures.run),
 ]
 

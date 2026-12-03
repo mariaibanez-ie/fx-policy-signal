@@ -45,6 +45,8 @@ src/models.py               walk-forward logistic regression and XGBoost, tuned 
 src/evaluate.py             positions, costs, Sharpe, drawdown, turnover, regimes, diagnostics
 src/dml_analysis.py         Double/Debiased ML, placebo and robustness
 src/interpret.py            SHAP (XGBoost) and coefficients (logistic)
+src/decomposition.py        which change removes the naive edge: stationarity vs tuning
+src/inference.py            Newey-West t-stats and block-bootstrap Sharpe confidence intervals
 src/figures.py              all manuscript figures + results/numbers.json
 app/app.py                  Streamlit dashboard
 notebooks/run_all_colab.ipynb   Colab reproduction notebook
@@ -67,6 +69,8 @@ figures/                    every figure in the manuscript
 | Figure 4, ablation | `figures/fig4_ablation.png` | `src/figures.py` |
 | Figure 5, cost sensitivity and VIX regimes | `figures/fig5_robustness.png`, `results/cost_sensitivity.csv`, `results/regimes.csv` | `src/evaluate.py` |
 | Yearly returns, long share, correlations | `results/yearly.csv`, `results/long_share_by_year.csv`, `results/diagnostics.csv` | `src/evaluate.py` |
+| Robustness: stationarity vs tuning (2 × 2) | `results/decomposition.csv` | `src/decomposition.py` |
+| Significance: Newey-West t-stats, bootstrap Sharpe CIs | `results/inference.csv`, `results/sharpe_differences.csv` | `src/inference.py` |
 | Figure 6, SHAP | `figures/fig6_shap.png`, `results/shap_xgboost.csv` | `src/interpret.py` |
 | Logistic coefficients | `results/logistic_coefficients.csv` | `src/interpret.py` |
 | Figure 7 and table, DML | `figures/fig7_dml.png`, `results/dml.csv` | `src/dml_analysis.py` |
