@@ -1,0 +1,14 @@
+strategy,sharpe,sharpe_ci_low,sharpe_ci_high,t_stat_iid,t_stat_newey_west,p_value_newey_west
+logistic | price only,-0.306,-0.938,0.35,-0.753,-0.829,0.407
+logistic | stance only,0.376,-0.347,1.08,0.924,0.934,0.35
+logistic | price + stance,-0.042,-0.686,0.649,-0.102,-0.11,0.912
+logistic | dictionary only,0.305,-0.41,1.078,0.749,0.796,0.426
+logistic | price + dictionary,0.096,-0.592,0.854,0.235,0.248,0.804
+xgboost | price only,0.431,-0.274,1.126,1.058,1.073,0.283
+xgboost | stance only,-0.109,-0.834,0.642,-0.269,-0.283,0.777
+xgboost | price + stance,0.155,-0.608,1.009,0.381,0.367,0.713
+xgboost | dictionary only,0.372,-0.329,1.056,0.913,0.98,0.327
+xgboost | price + dictionary,0.327,-0.447,1.193,0.804,0.802,0.422
+"logistic | naive (untuned, level features)",0.804,-0.037,1.644,1.975,1.932,0.053
+buy and hold EUR/USD,-0.427,-1.222,0.314,-1.048,-1.111,0.267
+carry (long higher-rate currency),0.426,-0.314,1.221,1.047,1.109,0.267
